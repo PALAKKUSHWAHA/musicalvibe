@@ -1,0 +1,23 @@
+{
+  "name": "moodify-ml",
+  "version": "1.0.0",
+  "description": "Machine Learning module for Moodify - a mood-based song and podcast recommender.",
+  "main": "src/train.ts",
+  "scripts": {
+    "train": "ts-node src/train.ts",
+    "features": "ts-node src/features.ts"
+  },
+  "dependencies": {
+    "tensorflow": "^2.8.0",
+    "numpy": "^1.21.0",
+    "pandas": "^1.3.0",
+    "scikit-learn": "^0.24.2",
+    "nltk": "^3.6.3"
+  },
+  "devDependencies": {
+    "ts-node": "^10.0.0",
+    "typescript": "^4.5.0"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
